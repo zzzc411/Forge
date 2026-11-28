@@ -1,0 +1,28 @@
+{
+  "name": "forge-lowcode",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Forge — 模型驱动的低代码平台（Model-Driven Low-Code Platform）",
+  "type": "module",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "start": "npm run start -w server",
+    "seed": "node server/scripts/seed.mjs",
+    "seed:reset": "node server/scripts/seed.mjs --reset",
+    "test": "node server/scripts/smoke.mjs",
+    "test:smoke": "node server/scripts/smoke.mjs",
+    "test:e2e": "node scripts/e2e.mjs",
+    "shot": "node scripts/shot.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
