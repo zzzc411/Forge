@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="cover" font-family="Microsoft YaHei">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#16191F"/>
+
+  <g id="grid-lines" data-pptx-bounds="96 120 1088 480" data-pptx-role="decoration">
+    <line x1="0" y1="0" x2="1280" y2="0" stroke="#2B313B" stroke-width="1"/>
+    <line x1="0" y1="480" x2="1280" y2="480" stroke="#2B313B" stroke-width="1"/>
+    <line x1="0" y1="0" x2="0" y2="720" stroke="#2B313B" stroke-width="1"/>
+    <line x1="1088" y1="0" x2="1088" y2="720" stroke="#2B313B" stroke-width="1"/>
+  </g>
+
+  <g id="brand-mark" data-pptx-bounds="96 150 96 96">
+    <rect x="96" y="150" width="96" height="96" fill="none" stroke="#B98A2E" stroke-width="2"/>
+    <path d="M144 168 L112 186 L112 214 L144 232 L176 214 L176 186 Z" fill="none" stroke="#B98A2E" stroke-width="2"/>
+    <path d="M144 182 L128 191 L128 209 L144 218 L160 209 L160 191 Z" fill="none" stroke="#E8EBEF" stroke-width="1.5"/>
+  </g>
+
+  <g id="kicker" data-pptx-bounds="96 270 560 34">
+    <text x="96" y="294" font-size="17" fill="#B98A2E" letter-spacing="4">MODEL-DRIVEN LOW-CODE PLATFORM</text>
+  </g>
+
+  <g id="title" data-pptx-bounds="96 316 760 160">
+    <text x="96" y="392" font-size="88" font-weight="bold" fill="#F3F5F7" letter-spacing="6">Forge</text>
+    <text x="98" y="452" font-size="40" font-weight="bold" fill="#F3F5F7" letter-spacing="2">模型驱动的低代码平台</text>
+  </g>
+
+  <g id="thesis" data-pptx-bounds="96 496 620 100">
+    <line x1="96" y1="496" x2="180" y2="496" stroke="#B98A2E" stroke-width="2"/>
+    <text x="96" y="540" font-size="24" fill="#A8B0BC">元模型是模具，<tspan x="96" dy="36">业务系统是铸件。</tspan></text>
+  </g>
+
+  <g id="meta-footer" data-pptx-bounds="860 496 324 104">
+    <text x="1184" y="528" font-size="16" fill="#5B6472" text-anchor="end">2024 级软件工程</text>
+    <text x="1184" y="556" font-size="16" fill="#5B6472" text-anchor="end">《中级软件设计实作》课题四</text>
+    <text x="1184" y="592" font-size="16" fill="#B98A2E" text-anchor="end">github.com/zzzc411/Forge</text>
+  </g>
+</svg>
